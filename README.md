@@ -4,8 +4,6 @@ Laboratórios práticos de AWS feitos no curso de Computação em Nuvem da Escol
 
 ## Arquitetura
 
-```mermaid
-
 [Diagrama animado da arquitetura AWS.html](https://github.com/user-attachments/files/36225938/Diagrama.animado.da.arquitetura.AWS.html)
 <div style="box-sizing:border-box;width:100%;background:#ffffff;border-radius:8px;padding:8px;"><svg xmlns="http://www.w3.org/2000/svg" width="1400" height="780" viewBox="0 0 1400 780" style="width:100%;height:auto;display:block;">
   <defs>
