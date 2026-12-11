@@ -14,7 +14,6 @@ Laboratórios práticos de AWS feitos no curso de Computação em Nuvem da Escol
 - Conectei na instância via SSH pelo terminal.
 - Confirmei o acesso com `whoami` (usuário `ubuntu`) e `uname -a` (kernel Linux da AWS).
 
-**Print:** `prints/ec2-ssh.png`
 
 ## Lab 2 — S3: hospedar um site estático
 
