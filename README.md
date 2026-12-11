@@ -22,7 +22,7 @@ Laboratórios práticos de AWS feitos no curso de Computação em Nuvem da Escol
 - Enviei a página `index.html` com o texto "Hello, Escola da Nuvem! Bem-vindo ao mundo da computação em nuvem."
 - Acessei o site pelo endereço do bucket e a página carregou.
 
-**Print:** `prints/s3-site.png`
+![Print do site S3](prints/s3-site.jpg)
 
 ## Tecnologias
 
